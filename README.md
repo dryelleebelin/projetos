@@ -19,4 +19,4 @@ git clone https://github.com/dryelleebelin/projetos.git
 
 ## 👩‍💻 Autora
 
-Mais sobre mim no [perfil do GitHub](https://github.com/dryelleebelin) e no [portfólio](https://dryelleebelin.vercel.app/).
+Mais sobre mim no [perfil do GitHub](https://github.com/dryelleebelin) e no [portfólio](https://dryelleebelin.com/).
